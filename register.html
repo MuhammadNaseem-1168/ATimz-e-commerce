@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./dist/output.css" />
+    <title>Register</title>
+  </head>
+  <body>
+    <div class="fixed w-screen -z-10 h-screen overflow-hidden">
+      <video
+        autoplay
+        muted
+        loop
+        class="absolute w-auto min-w-full min-h-full max-w-none object-cover opacity-100"
+      >
+        <source
+          src="./assets/vedios/8d81b39356454a18affb1cbf92384562.mp4"
+          type="video/mp4"
+        />
+      </video>
+    </div>
+    <div class="flex justify-center items-center h-screen w-screen flex-col">
+      <form
+        id="registerform"
+        class="flex justify-center flex-col p-18 gap-4 bg-black/70 rounded-4xl border-red-800 border-2"
+      >
+        <h2
+          class="font-extrabold items-center justify-center flex pb-4 mb-3 text-2xl text-white"
+        >
+          Register
+        </h2>
+        <label class="font-bold text-xl text-white" for="username">Name</label>
+        <input
+          class="bg-gray-300 border-2 rounded-2xl px-3 h-8"
+          type="text"
+          pattern="^[a-zA-Z]+$"
+          placeholder="Name"
+          required
+          id="username"
+        />
+        <label class="font-bold text-xl text-white" for="username">Email</label>
+        <input
+          class="bg-gray-300 border-2 rounded-2xl px-3 h-8"
+          type="email"
+          placeholder="Username@gmail.com"
+          required
+          id="email"
+        />
+        <label class="font-bold text-xl text-white" for="passward"
+          >passward</label
+        >
+        <input
+          class="bg-gray-300 border-2 rounded-2xl px-3 h-8"
+          type="password"
+          placeholder="Password"
+          required
+          id="password"
+        />
+        <label class="font-bold text-xl text-white" for="passward"
+          >Confirm passward</label
+        >
+        <input
+          class="bg-gray-300 border-2 rounded-2xl px-3 h-8"
+          type="password"
+          placeholder="password"
+          required
+          id="confirm-password"
+        />
+        <div class="flex items-center justify-center">
+          <button
+            id="register-btn"
+            class="bg-blue-900 rounded-xl p-1 font-bold w-44 cursor-pointer hover:bg-blue-500"
+            type="submit"
+          >
+            Register
+          </button>
+        </div>
+
+        <div>
+          <span class="text-gray-300 font-bold">
+            if you already have account.!</span
+          >
+          <a class="font-extrabold text-white" href="login.html"> Login</a>
+        </div>
+      </form>
+    </div>
+    <script src="register.js"></script>
+  </body>
+</html>

@@ -1,0 +1,91 @@
+[
+ 
+  {
+    "id": 2,
+    "name": "Black Sport",
+    "brand": "Casio",
+    "price": "$120",
+    "description": "Durable sports watch with digital display.",
+    "image": "watch2.png.webp"
+  },
+  {
+    "id": 3,
+    "name": "Luxury Gold",
+    "brand": "Omega",
+    "price": "$400",
+    "description": "Premium gold finish watch for formal events.",
+    "image": "watch3.png.webp"
+  },
+  {
+    "id": 4,
+    "name": "Leather Classic",
+    "brand": "Fossil",
+    "price": "$180",
+    "description": "Brown leather strap with minimalist design.",
+    "image": "watch4.png.webp"
+  },
+  {
+    "id": 5,
+    "name": "Smart Pro",
+    "brand": "Apple",
+    "price": "$350",
+    "description": "Advanced smartwatch with fitness tracking.",
+    "image": "watch5.png.webp"
+  },
+  {
+    "id": 6,
+    "name": "Ocean Blue",
+    "brand": "Seiko",
+    "price": "$220",
+    "description": "Blue dial with stainless steel body.",
+    "image": "watch6.png.webp"
+  },
+  {
+    "id": 7,
+    "name": "Night Black",
+    "brand": "Tissot",
+    "price": "$300",
+    "description": "Matte black finish with date display.",
+    "image": "watch7.png.webp"
+  },
+  {
+    "id": 8,
+    "name": "Vintage Brown",
+    "brand": "Titan",
+    "price": "$140",
+    "description": "Classic vintage design with leather strap.",
+    "image": "watch8.png.webp"
+  },
+  {
+    "id": 9,
+    "name": "Steel Chronograph",
+    "brand": "Citizen",
+    "price": "$270",
+    "description": "Chronograph watch with stopwatch feature.",
+    "image": "watch9.png.webp"
+  },
+  {
+    "id": 10,
+    "name": "Rose Gold",
+    "brand": "Michael Kors",
+    "price": "$320",
+    "description": "Stylish rose gold watch for women.",
+    "image": "watch10.png.webp"
+  },
+  {
+    "id": 11,
+    "name": "Digital Sport X",
+    "brand": "G-Shock",
+    "price": "$150",
+    "description": "Shock-resistant sports watch.",
+    "image": "watch11.png.webp"
+  },
+  {
+    "id": 12,
+    "name": "Minimal White",
+    "brand": "Daniel Wellington",
+    "price": "$200",
+    "description": "Clean white dial with modern look.",
+    "image": "watch12.png.webp"
+  }
+]
